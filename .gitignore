@@ -81,6 +81,7 @@ env.*
 .env*
 
 */.kotlin
-docs
+**/docs/*
+!/docs/screenshots/
 
 .claude
